@@ -1,0 +1,27 @@
+# Never commit copyrighted ROMs, ISOs, BIOS, or save files
+*.gba
+*.gbc
+*.gb
+*.nds
+*.sfc
+*.smc
+*.nes
+*.md
+*.gen
+*.bin
+*.cue
+*.iso
+*.cso
+*.chd
+*.sav
+*.ss*
+*.state
+*.exe
+*.dll
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+!README.md
+!ROMHACK.md
+!LICENSE
